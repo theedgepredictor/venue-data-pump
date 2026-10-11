@@ -11058,5 +11058,25 @@
         "images": [],
         "geocodingId": "gilbertstatenewburyparkcalifornia91320",
         "lastUpdated": "2026-10-04 14:27:54"
+    },
+    "10793": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/venues/10793?lang=en&region=us",
+        "fullName": "Frontwave Arena",
+        "capacity": null,
+        "grass": false,
+        "indoor": true,
+        "images": [],
+        "geocodingId": "frontwavearena3475herodriveelcorazonranchodelorooceansidesandiegocountycalifornia90257unitedstates",
+        "lastUpdated": "2026-10-11 15:09:06"
+    },
+    "4562": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/venues/4562?lang=en&region=us",
+        "fullName": "The Monument",
+        "capacity": null,
+        "grass": false,
+        "indoor": true,
+        "images": [],
+        "geocodingId": "themonument444northmountrushmoreroadrapidcitypenningtoncountysouthdakota57701unitedstates",
+        "lastUpdated": "2026-10-11 15:09:06"
     }
 }

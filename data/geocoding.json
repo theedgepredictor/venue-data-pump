@@ -31708,5 +31708,33 @@
         "zipCode": null,
         "elevation": null,
         "lastUpdated": null
+    },
+    "frontwavearena3475herodriveelcorazonranchodelorooceansidesandiegocountycalifornia90257unitedstates": {
+        "requestedAddress": "Frontwave Arena, Oceanside, CA, 92056",
+        "codedAddress": "Frontwave Arena, 3475, Hero Drive, El Corazon, Rancho del Oro, Oceanside, San Diego County, California, 90257, United States",
+        "latitude": 33.2074609,
+        "longitude": -117.3147323,
+        "provider": "OSM",
+        "h3Index": null,
+        "name": "Frontwave Arena",
+        "city": "Oceanside",
+        "state": "CA",
+        "zipCode": "92056",
+        "elevation": null,
+        "lastUpdated": null
+    },
+    "themonument444northmountrushmoreroadrapidcitypenningtoncountysouthdakota57701unitedstates": {
+        "requestedAddress": "The Monument, Rapid City, SD",
+        "codedAddress": "The Monument, 444, North Mount Rushmore Road, Rapid City, Pennington County, South Dakota, 57701, United States",
+        "latitude": 44.0877639,
+        "longitude": -103.225399,
+        "provider": "OSM",
+        "h3Index": null,
+        "name": "The Monument",
+        "city": "Rapid City",
+        "state": "SD",
+        "zipCode": null,
+        "elevation": null,
+        "lastUpdated": null
     }
 }
