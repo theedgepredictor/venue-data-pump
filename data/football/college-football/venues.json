@@ -12268,5 +12268,128 @@
         "images": [],
         "geocodingId": "starlingwayrockymountnorthcarolina27803",
         "lastUpdated": "2026-08-16 09:14:26"
+    },
+    "13096": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13096?lang=en&region=us",
+        "fullName": "Neenah Rocket Stadium",
+        "capacity": null,
+        "grass": true,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "54956neenahwisconsin",
+        "lastUpdated": "2026-12-26 13:42:30"
+    },
+    "13107": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13107?lang=en&region=us",
+        "fullName": "Bank Independent Stadium",
+        "capacity": null,
+        "grass": false,
+        "indoor": false,
+        "images": [
+            {
+                "href": "https://a.espncdn.com/i/venues/college-football/day/interior/13107.jpg",
+                "width": 2000,
+                "height": 1125,
+                "alt": "",
+                "rel": [
+                    "full",
+                    "day",
+                    "interior"
+                ],
+                "lastUpdated": null
+            }
+        ],
+        "geocodingId": "bankindependent",
+        "lastUpdated": "2026-12-26 13:42:31"
+    },
+    "13230": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13230?lang=en&region=us",
+        "fullName": "NEC Football Field",
+        "capacity": null,
+        "grass": true,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "hennikernewhampshire",
+        "lastUpdated": "2026-12-26 13:42:32"
+    },
+    "13231": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13231?lang=en&region=us",
+        "fullName": "Anchor D Stadium",
+        "capacity": null,
+        "grass": false,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "anchordstadiumharrisonavenuegoodwelltexascountyoklahoma73939unitedstates",
+        "lastUpdated": "2026-12-26 13:42:32"
+    },
+    "13232": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13232?lang=en&region=us",
+        "fullName": "Greg Sherwood Memorial Stadium",
+        "capacity": null,
+        "grass": false,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "gregsherwoodmemorialstateadium",
+        "lastUpdated": "2026-12-26 13:42:33"
+    },
+    "13233": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13233?lang=en&region=us",
+        "fullName": "W.E. Anderson Stadium",
+        "capacity": null,
+        "grass": true,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "weandersonstadiumchoctawroadlangstonlogancountyoklahoma73050unitedstates",
+        "lastUpdated": "2026-12-26 13:42:34"
+    },
+    "13234": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13234?lang=en&region=us",
+        "fullName": "Crowley ISD Stadium",
+        "capacity": null,
+        "grass": false,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "crowleyisdmultipurposestadiumcrowleypridedrivefortworthtarrantcountytexas76134unitedstates",
+        "lastUpdated": "2026-12-26 13:42:35"
+    },
+    "13235": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13235?lang=en&region=us",
+        "fullName": "Raider Stadium",
+        "capacity": null,
+        "grass": true,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "raiderstadiumwightmanstreetashlandjacksoncountyoregon97520unitedstates",
+        "lastUpdated": "2026-12-26 13:42:35"
+    },
+    "13277": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13277?lang=en&region=us",
+        "fullName": "Community Stadium",
+        "capacity": null,
+        "grass": false,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "communitystateadium",
+        "lastUpdated": "2026-12-26 13:42:37"
+    },
+    "13278": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/13278?lang=en&region=us",
+        "fullName": "Alumni Coliseum",
+        "capacity": null,
+        "grass": false,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "alumnicoliseumbaphilltrailsouthwestbuttesilverbowcountymontana59703unitedstates",
+        "lastUpdated": "2026-12-26 13:42:37"
+    },
+    "4882": {
+        "ref": "http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/venues/4882?lang=en&region=us",
+        "fullName": "Hiram Bithorn Stadium",
+        "capacity": null,
+        "grass": true,
+        "indoor": false,
+        "images": [],
+        "geocodingId": "estadiohirambithornsosaavenidafranklindelanoroosevelthatoreynorteropiedrassanjuanpuertorico00936unitedstates",
+        "lastUpdated": "2026-12-26 13:42:38"
     }
 }
